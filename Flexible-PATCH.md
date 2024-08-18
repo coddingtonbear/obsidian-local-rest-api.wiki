@@ -39,3 +39,4 @@ The new API will be able to append or replace content in an identified target.
 - What are the functions of `prepend` and `append` in `frontmatter`?  Does that change between when the data type found there is a `string` or a `list`?
 - Does it make sense that the zone you target when using `heading` does not include the heading itself (and instead starts immediately afterward)?  If so: would the `block` ID referenced when using `block` also not be included in the "zone"?
 - How does leading and trailing newlines interact with this?  Do we need to handle it in any special way?  Maybe we need an option to either configure this to ignore it?
+- How can we make it possible for you to use a non-ASCII value as a `Target`?  HTTP Headers can have only ASCII characters; so we'll need to allow for some way of encoding non-ASCII characters so you can target headings that are written in languages like Russian, Arabic, or Chinese.

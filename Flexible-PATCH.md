@@ -1,3 +1,5 @@
+To be notified of this feature's release once it is, follow #26. 
+
 # Current API
 
 The current `PATCH` API supports positioning content relative only to a known Heading, and also only supports appending content.
@@ -24,6 +26,7 @@ The new API will be able to append or replace content in an identified target.
   - For `block`: The ID of the block to use as our target.
   - For `frontmatter`: The name of the frontmatter field to use as our target.
 - `Target-Encoding` (`undefined` (default) | `'base64'`):
+  - There may be better encodings than `base64`, possibly?  Maybe we could instead just use URL-encoding, and make it *always* interpreted as such?
   - Not all languages only use ASCII characters -- for those languages, we will need to encode their UTF-8 bytes with `base64` to use them in a header.
 
 & will have some optional fields:

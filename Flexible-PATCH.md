@@ -23,6 +23,8 @@ The new API will be able to append or replace content in an identified target.
   - For `heading`: The name of the heading to use as our target.
   - For `block`: The ID of the block to use as our target.
   - For `frontmatter`: The name of the frontmatter field to use as our target.
+- `Target-Encoding` (`undefined` (default) | `'base64'`):
+  - Not all languages only use ASCII characters -- for those languages, we will need to encode their UTF-8 bytes with `base64` to use them in a header.
 
 & will have some optional fields:
 

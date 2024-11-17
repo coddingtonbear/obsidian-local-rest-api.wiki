@@ -1,4 +1,4 @@
-To be notified of this feature's release once it is, follow #26. 
+This was released as part of release 3.0 of this extension.  See [[Changes to PATCH requests between versions 2.0 and 3.0]] for more information.
 
 # Current API
 
